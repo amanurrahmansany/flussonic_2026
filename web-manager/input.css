@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@font-face{font-family:Manrope;src:url(font.woff2);font-weight:200 800;font-display:swap}
+body{font:600 16px Manrope,sans-serif;color-scheme:dark}
+.wrap{width:min(94%,1420px);margin-inline:auto}
+svg{width:19px;height:19px}
+.brand{color:#ff2338;margin-right:9px}
+.brand svg{width:39px;height:39px;stroke-width:2.4}
+.dot{width:8px;height:8px;border-radius:100%;background:#ff263b;box-shadow:0 0 0 4px #ff263b20}
+.pill,.square{@apply flex items-center justify-center gap-2 px-4 h-10 text-sm font-bold whitespace-nowrap rounded-full bg-[#19191d] text-zinc-300 border border-white/10 hover:bg-zinc-800}
+.square{@apply p-0 w-10 shrink-0 rounded-xl}
+nav{scrollbar-width:none}
+.pill[aria-pressed=true],#play,#badge{background:#ed192e;color:white;border-color:transparent}
+.panel{@apply rounded-2xl border border-white/10 overflow-hidden}
+aside{background:#131316}
+#list{scrollbar-width:thin;scrollbar-color:#38383e transparent}
+.channel{@apply flex items-center w-full gap-3 p-2.5 text-sm font-bold rounded-xl my-1 border border-transparent hover:bg-white/5}
+[hidden]{display:none!important}
+.channel[aria-current=true]{background:#ea182a20;border-color:#ff23384a}
+.signal{display:none;margin-left:auto;align-items:center;gap:3px;margin-right:6px}
+[aria-current=true] .signal{display:flex}
+.signal b{width:3px;height:10px;background:#ff263b;border-radius:2px}
+.signal b:nth-child(2){height:21px}
+.signal b:nth-child(3){height:15px}
+.logo{display:grid;place-content:center;width:40px;height:40px;background:white;border-radius:10px;font:bold 12px Arial;color:#122849;letter-spacing:-.6px}
+.fox{font:1000 14px Arial;letter-spacing:-1px}
+.fox:after{content:'SPORTS';font-size:7px;letter-spacing:0;text-align:center}
+.espn{font:bold italic 12px Arial;color:#dc1025}
+.bein{background:#61309c;color:white;font-size:16px}
+.star,.jalsha{font-size:30px;color:#1279ce}
+.jalsha{color:#ff4725}
+.ts,.bbc{background:#cc1020;color:white}
+.ts{font-size:26px;font-style:italic}
+.zee{background:#ff7115;color:white}
+.cn{font-size:21px;color:black}
+.mtv{background:#ffdc30;color:black}
+.zoom{color:#e51982}
+#mark .logo{width:52px;height:52px;border-radius:13px}
+#cover{background:linear-gradient(#0004,transparent 35%,#0001 60%,#000d)}
+video{object-fit:contain}
+video:not([controls]){object-fit:cover}
+#play{box-shadow:0 0 0 9px #ffffff30}
+#play:hover{transform:scale(1.06)}
+#play svg{width:32px;height:32px;margin-left:3px}
+#play svg,#start svg,#save[aria-pressed=true] svg{fill:currentColor}
+#save[aria-pressed=true],#sound[aria-pressed=true]{color:#ff3042}
+@media(max-width:767px){
+.wrap{width:92%}
+.pill{height:36px;padding-inline:13px;font-size:13px}
+#mark .logo,.square{width:35px;height:35px}
+#play svg{width:22px;height:22px}
+#list{max-height:480px}
+}
+.admin .panel{@apply bg-[#141416] p-5 sm:p-7}
+.admin h1,.admin h2{@apply text-2xl font-extrabold tracking-tight}
+.admin label{@apply block text-sm text-zinc-300 min-w-0}
+.admin input,.admin select{@apply block w-full mt-2 bg-[#0c0c0e] text-white border border-white/15 rounded-lg h-11 px-3 outline-none focus:border-red-500}
+.admin input[type=hidden]{display:none}
+.admin button,.admin a{@apply rounded-lg bg-zinc-800 hover:bg-zinc-700 px-4 py-2.5 text-sm font-bold}
+.admin .primary{@apply bg-red-600 hover:bg-red-500}
+.admin .danger{@apply bg-red-500/15 text-red-400 hover:bg-red-500/25}
+.dashboard{@apply grid gap-5 items-start max-w-7xl md:grid-cols-[220px_minmax(0,1fr)]}
+.admin .menu{@apply grid gap-2 p-3 grid-cols-2 md:grid-cols-1 md:sticky md:top-5}
+.admin .menu h2{@apply col-span-full text-lg p-2}
+.admin .menu a{@apply flex items-center gap-2 text-zinc-300 bg-transparent hover:bg-white/5 px-2 md:px-4}
+.admin .menu a[aria-current=page]{@apply bg-red-500/15 text-red-400}
