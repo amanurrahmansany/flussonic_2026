@@ -1,0 +1,20 @@
+{
+  "name": "sany-tv",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tailwindcss -i input.css -o assets/style.css --content ./index.php,./admin.php,./includes/*.php --minify"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "hls.js": "^1.7.5",
+    "lucide-static": "^1.96.0",
+    "playwright-core": "^1.66.1",
+    "tailwindcss": "^3.4.19"
+  }
+}
